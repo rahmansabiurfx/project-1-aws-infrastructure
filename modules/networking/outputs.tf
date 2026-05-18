@@ -1,5 +1,5 @@
 # ─────────────────────────────────────────────────────────────
-KEY VALUES FOR THE NETWORKING MODULE:
+#KEY VALUES FOR THE NETWORKING MODULE:
 # ─────────────────────────────────────────────────────────────
 
 output "vpc_id" {
