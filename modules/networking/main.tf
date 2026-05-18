@@ -1,4 +1,3 @@
-# modules/networking/main.tf
 # ─────────────────────────────────────────────────────────────
 # Network foundation for the three-tier architecture.
 # ─────────────────────────────────────────────────────────────

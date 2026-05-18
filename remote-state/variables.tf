@@ -1,10 +1,5 @@
-#remote-state/variables.tf
 # ─────────────────────────────────────────────────────────────
 #Input variables for the remote state backend.
-#
-#These define what information this configuration needs.
-#The actual values are provided when terraform apply is run
-#(via -var flags or a .tfvars file).
 # ─────────────────────────────────────────────────────────────
 
 variable "aws_region" {

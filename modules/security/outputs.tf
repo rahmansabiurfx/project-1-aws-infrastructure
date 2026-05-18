@@ -1,7 +1,6 @@
-# modules/security/outputs.tf
 # ─────────────────────────────────────────────────────────────
 # Security group IDs for other modules to use.
-
+# ─────────────────────────────────────────────────────────────
 
 
 output "alb_security_group_id" {

@@ -1,7 +1,5 @@
-# modules/compute/variables.tf
 # ─────────────────────────────────────────────────────────────
-# CHANGE FROM PREVIOUS VERSION:
-#   - Added: db_secret_arn for Secrets Manager IAM policy
+# INPUTS FOR THE COMPUTE MODULE:
 # ─────────────────────────────────────────────────────────────
 
 # ─── Naming ────────────────────────────────────────────────

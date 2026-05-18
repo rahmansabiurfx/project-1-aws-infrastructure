@@ -1,6 +1,6 @@
-# modules/security/variables.tf
 # ─────────────────────────────────────────────────────────────
 # Inputs for the security module.
+# ─────────────────────────────────────────────────────────────
 
 variable "project_name" {
   description = "Project name, used as prefix for resource names"

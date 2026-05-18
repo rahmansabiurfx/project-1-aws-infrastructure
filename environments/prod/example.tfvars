@@ -1,5 +1,6 @@
+# ─────────────────────────────────────────────────────────────
 # environments/prod/example.tfvars
-# Copy to terraform.tfvars and fill in with actual values.
+# ─────────────────────────────────────────────────────────────
 
 aws_region   = "us-east-1"
 project_name = "orderly-infra"

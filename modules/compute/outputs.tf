@@ -1,6 +1,6 @@
-# modules/compute/outputs.tf
 # ─────────────────────────────────────────────────────────────
 # Key values from the compute module.
+# ─────────────────────────────────────────────────────────────
 
 output "alb_dns_name" {
   description = "DNS name of the ALB — use this URL to access the application"

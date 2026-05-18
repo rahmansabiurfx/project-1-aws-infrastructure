@@ -1,6 +1,6 @@
-# modules/networking/outputs.tf
 # ─────────────────────────────────────────────────────────────
-
+KEY VALUES FOR THE NETWORKING MODULE:
+# ─────────────────────────────────────────────────────────────
 
 output "vpc_id" {
   description = "ID of the created VPC"

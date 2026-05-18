@@ -1,6 +1,6 @@
-# modules/security/main.tf
 # ─────────────────────────────────────────────────────────────
 # Security groups for the three-tier architecture.
+# ─────────────────────────────────────────────────────────────
 
 
 locals {

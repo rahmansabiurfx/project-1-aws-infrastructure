@@ -1,17 +1,5 @@
-# remote-state/main.tf
 # ─────────────────────────────────────────────────────────────
 # Terraform Remote State Backend — Bootstrap Configuration
-#
-# This creates TWO resources:
-#   1. S3 Bucket     → Stores the state file (encrypted, versioned)
-#   2. DynamoDB Table → Provides locking (prevents concurrent access)
-#
-# DEPLOYMENT: This is applied ONCE at the start of the project.
-#             After that, it's rarely touched.
-#
-# STATE: This configuration uses LOCAL state (the bootstrap
-#        exception). All other configurations use the S3 backend
-#        that this configuration creates.
 # ─────────────────────────────────────────────────────────────
 
 # ─────────────────────────────────────────────────────────────

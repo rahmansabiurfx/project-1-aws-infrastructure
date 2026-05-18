@@ -1,8 +1,5 @@
-# environments/dev/variables.tf
 # ─────────────────────────────────────────────────────────────
 # Variables for the dev environment.
-#
-# CHANGE: db_password removed — now auto-generated in database module
 # ─────────────────────────────────────────────────────────────
 
 # ─── General ───────────────────────────────────────────────

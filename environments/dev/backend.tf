@@ -1,7 +1,6 @@
-# environments/dev/backend.tf
 # ─────────────────────────────────────────────────────────────
 # Remote state backend configuration.
-
+# ─────────────────────────────────────────────────────────────
 
 
 terraform {

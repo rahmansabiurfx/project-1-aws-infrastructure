@@ -1,9 +1,5 @@
-# remote-state/outputs.tf
 # ─────────────────────────────────────────────────────────────
 # Values displayed after terraform apply.
-#
-# You'll need these values to configure the backend in
-# environments/dev/backend.tf and environments/prod/backend.tf
 # ─────────────────────────────────────────────────────────────
 
 output "state_bucket_name" {

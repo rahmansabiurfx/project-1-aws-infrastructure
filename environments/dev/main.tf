@@ -1,10 +1,5 @@
-# environments/dev/main.tf
 # ─────────────────────────────────────────────────────────────
 # Dev environment — wires all modules with dev-specific parameters.
-#
-# CHANGE FROM PREVIOUS VERSION:
-#   - db_password no longer passed to database module
-#   - db_secret_arn passed from database module to compute module
 # ─────────────────────────────────────────────────────────────
 
 terraform {

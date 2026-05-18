@@ -1,11 +1,5 @@
-# modules/database/main.tf
 # ─────────────────────────────────────────────────────────────
 # RDS PostgreSQL database with Secrets Manager integration.
-#
-# Creates:
-#   - Random secure password
-#   - AWS Secrets Manager secret
-#   - RDS PostgreSQL instance
 # ─────────────────────────────────────────────────────────────
 
 terraform {

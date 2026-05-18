@@ -1,4 +1,3 @@
-# modules/database/outputs.tf
 # ─────────────────────────────────────────────────────────────
 # Database connection information and Secrets Manager references.
 # ─────────────────────────────────────────────────────────────

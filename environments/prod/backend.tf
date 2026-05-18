@@ -1,7 +1,3 @@
-# environments/prod/backend.tf
-# ─────────────────────────────────────────────────────────────
-# Remote state backend configuration.
-
 terraform {
   backend "s3" {
     bucket         = "rahmansabiurfx-terraform-state"
